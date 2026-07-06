@@ -1,0 +1,30 @@
+{
+  "name": "redirect-checker",
+  "version": "0.1.0",
+  "description": "Follow a URL's redirect chain hop by hop and detect loops and canonical issues.",
+  "type": "module",
+  "license": "MIT",
+  "main": "index.js",
+  "bin": {
+    "redirect-checker": "cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": "github:nometria/redirect-checker",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "redirect",
+    "301",
+    "302",
+    "http",
+    "seo"
+  ],
+  "files": [
+    "index.js",
+    "cli.js",
+    "README.md"
+  ]
+}
